@@ -1,0 +1,1 @@
+# Changelog\n\n## Ultimate Foundation\n- Expanded Supabase schema for categories, releases and admin audit.\n- Added RLS policies and security checklist.\n- Preserved Android app and CI starter.\n
